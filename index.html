@@ -597,10 +597,8 @@
           if (pct !== lastPct && (now - lastUiTime >= 150 || pct >= 92)) {
             lastUiTime = now;
             lastPct = pct;
-            const loadedMb = (loaded / 1048576).toFixed(1);
-            const totalMb = (total / 1048576).toFixed(1);
             setStatus(
-              `正在初始化识别系统（已加载 ${loadedMb} / ${totalMb} MB，${pct}%）...`,
+              `正在初始化识别系统（${pct}%）...`,
               "info",
               Math.max(5, pct)
             );
